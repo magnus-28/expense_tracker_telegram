@@ -1,0 +1,15 @@
+# Local environments & cache
+.conda/
+.venv/
+venv/
+__pycache__/
+*.py[oc]
+
+# Editor & secrets
+.vscode/
+.env
+.env.*
+
+# Excluded files
+bot.py
+finance.db
